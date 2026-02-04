@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <%- include('../partials/head') %>
+
+  <body>
+    <%- include('../partials/header') %>
+
+    <main class="main-container <%= className %>">
+      <h2 class="page-title"><%= subtitle %></h2>
+      <p class="description"><%= description %></p>
+
+      <% if (locals.type) { %>
+        <% if (type === "main") { %>
+          <img src="../images/crochetvsknit.jpg" width="350" height="auto" class="image" />
+          <p class="tag">You can make many different things with crochet and knitting!</p>
+        <% } else if (type === "hooks") { %>
+          <img src="../images/hooks.jpg" width="350" height="auto" class="image" />
+          <p class="tag">There are many kinds of crochet hooks!</p>
+        <% } else if (type === "needles") { %>
+          <img src="../images/needles.jpg" width="350" height="auto" class="image" />
+          <p class="tag">There are many kinds of knitting needles!</p>
+        <% } %>
+      <% } %>
+
+      <%- include('../partials/tools') %>
+
+    </main>
+
+    <%- include('../partials/footer') %>
+  </body>
+</html>

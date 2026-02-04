@@ -1,0 +1,96 @@
+* {
+  box-sizing: border-box;
+}
+
+body,
+html {
+  height: 100%;
+}
+
+body {
+  background-image: linear-gradient(to bottom, #7dcade, #eff8fb);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 2;
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+  color: #513b3c;
+  padding: 8px;
+}
+
+a:hover {
+  color: #c3acad;
+}
+
+.header {
+  color: #28231c;
+  margin: 16px 0;
+  text-align: center;
+}
+
+.active {
+  text-transform: uppercase;
+}
+
+.main-container {
+  background-color: #513b3c;
+  border-radius: 10px;
+  filter: drop-shadow(15px 15px 15px #353535);
+  flex-grow: 1;
+  margin: 16px auto;
+  opacity: 85%;
+  padding: 16px;
+  width: 60%;
+}
+
+.card__crochet {
+  background-color: #8e6769;
+}
+
+.card__knit {
+  background-color: #a9898a;
+}
+
+.card__tools {
+  background-color: #d6c2c3;
+}
+
+.page-title {
+  color: #c3acad;
+}
+
+.hide {
+  display: none;
+}
+
+.image {
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto;
+  width: 50%;
+}
+
+.tag,
+.type {
+  text-align: center;
+}
+
+li {
+  font-style: italic;
+}
+
+ul {
+  font-style: normal;
+}
+
+.footer {
+  color: #28231c;
+  text-align: center;
+}

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+  <%- include('../partials/head') %>
+
+  <body>
+    <%- include('../partials/header') %>
+    <main class="main-container <%= className %>">
+      <h2 class="page-title"><%= subtitle %></h2>
+      <p class="description"><%= description %></p>
+      <a href="<%= link %>"><%= linkText %></a>
+      <h3 class="<%= type === 'crochet' ? 'type' : 'hide' %>">Crocheting is fun!</h3>
+      <h3 class="<%= type === 'knitting' ? 'type' : 'hide' %>">Knitting is fun!</h3>
+    </main>
+
+    <%- include('../partials/footer') %>
+  </body>
+</html>
