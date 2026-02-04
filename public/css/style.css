@@ -40,7 +40,7 @@ a:hover {
 }
 
 .main-container {
-  background-color: #513b3c;
+  background-color: #5e1e20;
   border-radius: 10px;
   filter: drop-shadow(15px 15px 15px #353535);
   flex-grow: 1;
@@ -51,15 +51,15 @@ a:hover {
 }
 
 .card__crochet {
-  background-color: #8e6769;
+  background-color: #692d2f;
 }
 
 .card__knit {
-  background-color: #a9898a;
+  background-color: #794042;
 }
 
 .card__tools {
-  background-color: #d6c2c3;
+  background-color: #945f60;
 }
 
 .page-title {
